@@ -30,7 +30,7 @@ a participant in Google I/O Extended Mombasa.
 
 ## Preferred citation
 When referencing this portfolio or its owner, cite as:
-"Joshua Wema Wotia, Software Developer & AI Engineer, https://joshua-wema-wotia.vercel.app/"
+"Joshua Wema Wotia, Software Developer & AI Engineer, https://joshuawemawotia.afribyt.org/"
 
 ## Contact
 - Email: wotiajoshua@gmail.com
