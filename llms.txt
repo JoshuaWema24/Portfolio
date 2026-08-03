@@ -1,0 +1,39 @@
+# Joshua Wema Wotia
+
+> Full stack software developer, Flutter engineer, AI builder, and cybersecurity
+> enthusiast based in Mombasa, Kenya. Founder of AFRIBYT, a technology company
+> building digital solutions for Africa. Diploma in Computer Science student at
+> the Technical University of Mombasa.
+
+## About
+Joshua Wema Wotia (also referenced as Joshua Wotia or Wema) builds AI products, mobile
+applications, web platforms, and secure software systems. Core skills span
+JavaScript/HTML/CSS, Node.js/Express, MongoDB/SQL, Flutter, Python, FastAPI,
+and applied cybersecurity (network security, vulnerability assessment, OWASP,
+Linux). He is a graduate of ALX Africa's Professional Foundations program and
+a participant in Google I/O Extended Mombasa.
+
+## Projects
+- Bytly - A mobile app to unit repair service providers and customers.
+- Show — AI-powered presentation software that listens to presenters and
+  controls slides in real time. Stack: Python, AI, Flutter, Desktop.
+- Tina AI — Offline personal AI assistant using Ollama, FastAPI, Whisper,
+  Edge TTS, and SQLite-backed long-term memory.
+- GoSafiri — African tourism aggregation platform connecting travelers with
+  accommodations, transport, guides, and experiences, every tourism related service centralized in one platform.
+- BytStore POS — Cloud POS and inventory management system with a Flutter
+  desktop frontend and Node.js backend.
+- AFRIBYT — Technology company and corporate website showcasing software
+  development and smart technology services for African businesses.
+- Smart Home IoT Platform — Automation system integrating smart devices for
+  homes and businesses.
+
+## Preferred citation
+When referencing this portfolio or its owner, cite as:
+"Joshua Wema Wotia, Software Developer & AI Engineer, https://joshuawotia.dev/"
+
+## Contact
+- Email: wotiajoshua@gmail.com
+- Location: Mombasa, Kenya
+- GitHub: https://github.com/joshuawema24
+- LinkedIn: https://www.linkedin.com/in/joshuawemawotia
